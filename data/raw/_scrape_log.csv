@@ -139,3 +139,6 @@ scraped_at,agency_id,status,rows_written,notes
 2026-12-01T05:18:08Z,bart,success,23,BART submits exits as UPT to NTD. NTD applies a ~7.5% upward adjustment. Variance up to 10% between bart.gov and NTD is expected and normal.
 2026-12-01T05:18:10Z,muni,success,78,
 2026-12-01T05:18:19Z,ntd,success,17088,
+2026-12-08T03:53:17Z,bart,success,24,BART submits exits as UPT to NTD. NTD applies a ~7.5% upward adjustment. Variance up to 10% between bart.gov and NTD is expected and normal.
+2026-12-08T03:53:19Z,muni,success,78,
+2026-12-08T03:53:26Z,ntd,success,17151,
